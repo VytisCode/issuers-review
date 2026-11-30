@@ -1,0 +1,155 @@
+{
+ "parent": "cc45f6853c84a255",
+ "name": "DD_Funds_Robeco_3D_EM_IE0002Z12PN9_2026-11-27_DRAFT_documents.zip",
+ "sources": [
+  {
+   "key": "W1",
+   "title": "Robeco – product page Robeco 3D EM Equity UCITS ETF USD Acc (general facts, listings, fund managers, costs), read 26.11.2026",
+   "url": "https://www.robeco.com/en-int/products/funds/isin-ie0002z12pn9/robeco-3d-em-equity-ucits-etf-usd-acc",
+   "expect": [
+    "IE0002Z12PN9"
+   ]
+  },
+  {
+   "key": "W2",
+   "title": "Robeco – Sustainability policies and positions (stewardship, PAI statement), read 27.11.2026",
+   "url": "https://www.robeco.com/en-int/sustainable-investing/sustainability-policies-and-positions"
+  },
+  {
+   "key": "H1",
+   "title": "Robeco – Portfolio holdings, Robeco 3D EM UCITS ETF, Detailed Net Asset Valuation, as of 26.11.2026 (Excel, sheet 'Detailed Net Asset Valuation -')",
+   "url": "https://www.robeco.com/files/doce/Detailed_Net_Asset_Valuation_ETFEM.xlsx",
+   "expect": []
+  },
+  {
+   "key": "J1",
+   "title": "justETF – profile Robeco 3D EM Equity UCITS ETF USD Acc, IE0002Z12PN9, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE0002Z12PN9",
+   "expect": [
+    "IE0002Z12PN9"
+   ]
+  },
+  {
+   "key": "J2",
+   "title": "justETF – profile Robeco 3D EM Equity UCITS ETF USD Dis, IE00063T9YS5, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00063T9YS5",
+   "expect": [
+    "IE00063T9YS5"
+   ]
+  },
+  {
+   "key": "J3",
+   "title": "justETF – profile JPMorgan Global Emerging Markets Research Enhanced Index Equity Active UCITS ETF USD (acc), IE00BF4G6Z54, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BF4G6Z54",
+   "expect": [
+    "IE00BF4G6Z54"
+   ]
+  },
+  {
+   "key": "J4",
+   "title": "justETF – profile Fidelity Emerging Markets Equity Research Enhanced UCITS ETF ACC-USD, IE00BLRPN388, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BLRPN388",
+   "expect": [
+    "IE00BLRPN388"
+   ]
+  },
+  {
+   "key": "J5",
+   "title": "justETF – profile Xtrackers MSCI Emerging Markets UCITS ETF 1C, IE00BTJRMP35, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BTJRMP35",
+   "expect": [
+    "IE00BTJRMP35"
+   ]
+  },
+  {
+   "key": "J6",
+   "title": "justETF – profile iShares Core MSCI Emerging Markets IMI UCITS ETF (Acc), IE00BKM4GZ66, read 27.11.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BKM4GZ66",
+   "expect": [
+    "IE00BKM4GZ66"
+   ]
+  },
+  {
+   "key": "N1",
+   "title": "Robeco – press release “AFM imposes a fine on Robeco”, 08.04.2022",
+   "url": "https://www.robeco.com/en-int/media/news/afm-imposes-a-fine-on-robeco",
+   "expect": [
+    "AFM"
+   ]
+  },
+  {
+   "key": "N2",
+   "title": "Robeco – press release “AFM confirms Robeco has brought all the CDD-processes … up to the expected standard”, 29.07.2022",
+   "url": "https://www.robeco.com/en-int/media/news/afm-confirms-robeco-has-brought-all-the-cdd-processes-for-its-dutch-direct-retail-fund-distribution-activities-up-to-the-expected-standard",
+   "expect": [
+    "AFM"
+   ]
+  },
+  {
+   "key": "P1",
+   "title": "Robeco UCITS ICAV – Supplement for Robeco 3D EM Equity UCITS ETF, 4 September 2024 (part of the Prospectus of 4 September 2024; SFDR annex from p.11); PDF page = printed page",
+   "received": "P1_Robeco_UCITS_ICAV__Supplement_for_Robeco_3D_EM_Equity_UCITS_.pdf",
+   "url": "https://www.borsaitaliana.it/etp-listing/2025-00265-SUPPLEMENTS-MjAyNS0wMDI2NVNVUFBMRU1FTlRTbnVsbDE1MjQyMjgyMzQ2NjgzNTcyMDA=.pdf"
+  },
+  {
+   "key": "K1",
+   "title": "PRIIPs Key Information Document, Robeco 3D EM Equity UCITS ETF USD Acc (IE0002Z12PN9), release date 29.06.2026",
+   "received": "K1_PRIIPs_Key_Information_Document_Robeco_3D_EM_Equity_UCITS_ET.pdf",
+   "url": "https://www.robeco.com/files/doca/etf_em_a-prip-202606-profieen.pdf"
+  },
+  {
+   "key": "K2",
+   "title": "UCITS Key Investor Information, Robeco 3D EM Equity UCITS ETF USD Acc, accurate as of 12.02.2026",
+   "received": "K2_UCITS_Key_Investor_Information_Robeco_3D_EM_Equity_UCITS_ETF.pdf",
+   "url": "https://docs.extraetf.com/download/IE0002Z12PN9/en/KID/"
+  },
+  {
+   "key": "F1",
+   "title": "Factsheet, Robeco 3D EM Equity UCITS ETF USD Acc, figures as of 31.10.2026",
+   "received": "F1_Factsheet_Robeco_3D_EM_Equity_UCITS_ETF_USD_Acc_figures_as_o.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-fact-202610-profchen.pdf"
+  },
+  {
+   "key": "F2",
+   "title": "Factsheet, figures as of 30.09.2026",
+   "received": "F2_Factsheet_figures_as_of_30.09.2026.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-fact-202609-profchen.pdf"
+  },
+  {
+   "key": "F3",
+   "title": "Factsheet, figures as of 31.08.2026",
+   "received": "F3_Factsheet_figures_as_of_31.08.2026.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-fact-202608-profchen.pdf"
+  },
+  {
+   "key": "F4",
+   "title": "Factsheet, figures as of 31.07.2026",
+   "received": "F4_Factsheet_figures_as_of_31.07.2026.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-fact-202607-profchen.pdf"
+  },
+  {
+   "key": "F5",
+   "title": "Factsheet, figures as of 30.06.2026",
+   "received": "F5_Factsheet_figures_as_of_30.06.2026.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-fact-202606-profchen.pdf"
+  },
+  {
+   "key": "A1",
+   "title": "Robeco UCITS ICAV – Annual report and audited financial statements, year ended 31.12.2025 (Swiss investors edition); PDF page",
+   "received": "A1_Robeco_UCITS_ICAV__Annual_report_and_audited_financial_state.pdf",
+   "url": "https://www.robeco.com/files/docm/annu-2025-robeco-ucits-icav-che-en.pdf"
+  },
+  {
+   "key": "A2",
+   "title": "Robeco UCITS ICAV – Interim report and unaudited financial statements, period ended 30.06.2026 (Swiss investors edition); PDF page",
+   "received": "A2_Robeco_UCITS_ICAV__Interim_report_and_unaudited_financial_st.pdf",
+   "url": "https://www.robeco.com/files/docm/semi-2026-robeco-ucits-icav-che-en.pdf"
+  },
+  {
+   "key": "E1",
+   "title": "Swiss Climate Scores report, Robeco 3D EM Equity UCITS ETF USD Acc, as of 31.10.2026",
+   "received": "E1_Swiss_Climate_Scores_report_Robeco_3D_EM_Equity_UCITS_ETF_US.pdf",
+   "url": "https://www.robeco.com/files/doca/ETF_EM_A-esc-202610-profchen.pdf"
+  }
+ ]
+}
