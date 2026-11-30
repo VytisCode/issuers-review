@@ -151,5 +151,24 @@
    "received": "E1_Swiss_Climate_Scores_report_Robeco_3D_EM_Equity_UCITS_ETF_US.pdf",
    "url": "https://www.robeco.com/files/doca/ETF_EM_A-esc-202610-profchen.pdf"
   }
- ]
+ ],
+ "problems": [
+  {
+   "key": "W1",
+   "why": "beveik tuščias (89 simb.)"
+  },
+  {
+   "key": "W2",
+   "why": "beveik tuščias (89 simb.)"
+  },
+  {
+   "key": "N1",
+   "why": "beveik tuščias (89 simb.)"
+  },
+  {
+   "key": "N2",
+   "why": "beveik tuščias (89 simb.)"
+  }
+ ],
+ "done": "80517bc597f9a87f"
 }
