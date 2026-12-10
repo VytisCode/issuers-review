@@ -1,20 +1,21 @@
 {
  "news": {
-  "date": "2026-12-09",
-  "new": 4,
+  "date": "2026-12-10",
+  "new": 15,
   "errors": []
  },
  "filings": {
-  "date": "2026-12-09",
-  "new": 0,
+  "date": "2026-12-10",
+  "new": 1,
   "baseline": 0,
   "errors": [
    "luminor: https://luminor.lv/en/financial-reports: HTTP Error 403: Forbidden",
-   "luminor: https://luminor.lv/en/placements: HTTP Error 403: Forbidden"
+   "luminor: https://luminor.lv/en/placements: HTTP Error 403: Forbidden",
+   "bigbank: https://investor.bigbank.eu/et/reporting/: HTTP Error 403: Forbidden"
   ]
  },
  "market": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "errors": []
  }
 }
