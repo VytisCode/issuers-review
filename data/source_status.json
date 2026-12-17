@@ -1,12 +1,12 @@
 {
  "news": {
-  "date": "2026-12-16",
-  "new": 10,
+  "date": "2026-12-17",
+  "new": 6,
   "errors": []
  },
  "filings": {
-  "date": "2026-12-16",
-  "new": 1,
+  "date": "2026-12-17",
+  "new": 0,
   "baseline": 0,
   "errors": [
    "luminor: https://luminor.lv/en/financial-reports: HTTP Error 403: Forbidden",
@@ -14,9 +14,7 @@
   ]
  },
  "market": {
-  "date": "2026-12-16",
-  "errors": [
-   "ecb_dfr: The read operation timed out"
-  ]
+  "date": "2026-12-17",
+  "errors": []
  }
 }
