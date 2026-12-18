@@ -38,7 +38,7 @@ ea_10y,2026-08,3.3395935506,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.
 ea_10y,2026-09,3.5816574153,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 ea_10y,2026-10,3.3650469366,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 ea_10y,2026-11,3.3090142346,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
-ea_10y,2026-12,3.1523735295,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
+ea_10y,2026-12,3.2139250102,https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 ea_hicp,2023-10,2.9,https://data.ecb.europa.eu/data/datasets/ICP/ICP.M.U2.N.000000.4.ANR
 ea_hicp,2023-11,2.4,https://data.ecb.europa.eu/data/datasets/ICP/ICP.M.U2.N.000000.4.ANR
 ea_hicp,2023-12,2.9,https://data.ecb.europa.eu/data/datasets/ICP/ICP.M.U2.N.000000.4.ANR
@@ -76,6 +76,7 @@ ecb_dfr,2025-04,2.25,https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.
 ecb_dfr,2025-06,2,https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV
 ecb_dfr,2026-06,2.25,https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV
 ecb_dfr,2026-09,2.5,https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV
+ecb_dfr,2026-12,2.75,https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV
 euribor_12m,2023-10,4.16,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 euribor_12m,2023-11,4.0220909,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 euribor_12m,2023-12,3.6791053,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
