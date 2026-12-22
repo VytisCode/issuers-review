@@ -2186,7 +2186,7 @@
       const dd = s => /^\d{4}-\d{2}-\d{2}$/.test(s) ? s.replace(/-/g, ".") : s;
       const n2 = v => v == null || isNaN(v) ? "" : v.toFixed(2);
       const pchg = (now, last) => now == null || last == null || isNaN(now) ? "" : (d => `<span class="${Math.abs(d) > 0.5 ? "bad" : ""}">${d.toFixed(2)}</span>`)(last - now);
-      const stI = s => /^confirmed/i.test(s) ? `<span class="ok" title="${esc(s)}">✓</span>` : /owner/i.test(s) ? `<span class="warn" title="${esc(s)}">◐</span>` : `<span class="bad" title="${esc(s)}">✗</span>`;
+      const stI = s => /^older/i.test(s) ? `<span class="warn" title="${esc(s)}">⚠</span>` : /^confirmed/i.test(s) ? `<span class="ok" title="${esc(s)}">✓</span>` : /owner/i.test(s) ? `<span class="warn" title="${esc(s)}">◐</span>` : `<span class="bad" title="${esc(s)}">✗</span>`;
       // trumpas standartinis šaltinis „Factsheet 2026.10.31“ (VIEW.labels) + valdytojo fondo puslapis kitam mėnesiui (VIEW.pages)
       const lab = r => (V.labels || {})[r[ci]] || `${/morningstar/i.test(r[si]) ? "Morningstar" : /monthly report/i.test(r[si]) ? "Monthly report" : /chart pack/i.test(r[si]) ? "Chart pack" : /internal/i.test(r[si]) ? "Internal table" : "Factsheet"} ${/^\d{4}-/.test(r[ai]) ? dd(r[ai]) : `(checked ${dd(V.retrieved || cur.x.date || "")})`}`;
       const pg = isin => { const g = (V.pages || {})[isin]; return !g ? "" : g.url ? ` · <a href="${esc(g.url)}" target="_blank" rel="noopener" title="${esc(g.what)} – to find next month's document">Fund page ↗</a>` : ` · <span class="muted" title="${esc(g.what)}">no fund page</span>`; };
@@ -2206,7 +2206,7 @@
           <td>${miss ? fDurIn(cur.x, isin, "src") + fDurIn(cur.x, isin, "note") + mLinks(miss, true) + pg(isin) : srcCell(r)}</td>
           <td class="nw num">${pchg(isNaN(v) ? null : v, lv)}</td><td>${stI(r[ti] || "")}</td></tr>`; }).join("")}</table></div>
 </div>
-        <p class="muted small">Change = last month − now, as in your table; above 0.5 years is red. ✓ read by Claude in the document · ◐ your value · ✗ not found. Source = this month's document (to check now); Fund page = the manager's page to find next month's document. Hover for the full text. Empty cell = Claude did not find it: type the value, date and source, or tick “not found”. Excel = your table layout first, then all sources; the documents button downloads the PDFs used.</p>
+        <p class="muted small">Change = last month − now, as in your table; above 0.5 years is red. ✓ read by Claude in the document · ◐ your value · ⚠ the latest available value, from an earlier month (see Date) · ✗ not found. Source = this month's document (to check now); Fund page = the manager's page to find next month's document. Hover for the full text. Empty cell = Claude did not find it: type the value, date and source, or tick “not found”. Excel = your table layout first, then all sources; the documents button downloads the PDFs used.</p>
         ${(V.missing || []).length && !isFinal(cur.x) ? `<div class="pbox"><b class="small">Send what you found to Claude</b> ${kindTag("ai")}<pre id="mp_${esc(cur.x.id)}">${esc(missPrompt(cur.x))}</pre>${promptBtn(missPrompt(cur.x))}</div>` : ""}`;
       FDUR_TSV = tsv.join("\n");
       // el. laiškui (Outlook): ta pati lentelė su įterptais stiliais ir veikiančiomis nuorodomis
