@@ -1,0 +1,219 @@
+=== pdf p.1 ===
+Key Information Document
+Purpose
+This document provides you with key information about this investment product. It is not marketing
+material. The information is required by law to help you understand the nature, risks, costs, potential gains
+and losses of this product and to help you compare it with other products.
+
+
+Product
+SEB Hybrid Capital Bond Fund
+Class R (EUR) non-distributing
+SEB Funds AB is a subsidiary of Skandinaviska Enskilda Banken AB (publ)
+ISIN: SE0019892050
+www.sebgroup.com/funds
+Call +46 771-365 365 for more information.
+The Swedish Financial Supervisory Authority (SFSA) is responsible for supervising the management company, SEB Funds AB, in relation to this Key
+Information Document (KID). This PRIIP product is authorised in Sweden and is managed by SEB Funds AB. SEB Funds AB is authorised in Sweden
+and regulated by the Swedish Financial Supervisory Authority (SFSA).
+The KID was issued 12 March 2026
+
+
+What is this product?
+Type                                                                         in value during your holding period, which is mainly dependent on
+The product is a UCITS fund                                                  interest rates and the impact of future interest rate developments on
+                                                                             the fund's various fixed-income securities, primarily based on
+Term                                                                         maturities and creditworthiness.
+The fund has no maturity date. The management company has the                The fund promotes sustainability characteristics and is therefore
+right to terminate the management of the fund. More information can          classified as Article 8 according to the EU Sustainable Finance
+be found in the fund's prospectus.                                           Disclosure Regulation (SFDR). The fund follows the management
+                                                                             company's sustainability policy, which is available at
+Objectives
+                                                                             www.sebgroup.com/funds.
+Investment objective The fund aims to increase the value of your
+investment over time by delivering a minimum average annual return           Share Class Benchmark This fund has no benchmark.
+of the risk-free rate, plus 2.5% over a normal economic cycle.               Subscription and Redemption You can normally buy and sell units in
+Investment policies The fund is actively managed and invests                 the fund every Swedish bank business day.
+primarily in fixed-income securities with a focus on so-called hybrid        Minimum initial investment: 1,000,000 EUR
+capital, mainly contingent convertible bonds (CoCos). The fund may
+                                                                             Distribution Policy The unit class is non-distributing.
+also invest in transferable securities, money market instruments,
+derivative instruments and shares in funds.                                  Intended retail investor
+The majority of the fixed-income securities in the fund are hybrid           The fund is primarily suitable for investors who have an investment
+capital and a minimum of 90% must be instruments that can be                 horizon of at least 3 year(s) and who are comfortable with the special
+considered hybrid capital, mainly CoCos. CoCos are fixed-income              risks and characteristics that accompany the product's investments.
+transferable subordinated securities without an expiration date that,        The fund investor must be able to accept that the value of the fund
+under certain predetermined circumstances, can be converted into             may fall in the short term in the event of an increase in interest rates.
+shares or written down in value. The fund will primarily invest in           The risk in the fund is reduced when saving in the longer term. The
+CoCos issued by European banks, but will also invest in such                 fund is well-suited as part of a well-composed savings portfolio.
+instruments issued by, for example, insurance companies and other
+non-financial companies. The fixed-income securities that the fund           Practical information
+invests in have a high credit rating, with a minimum of B- on Standard       Depositary Skandinaviska Enskilda Banken AB (publ)
+& Poor's scale or the equivalent. Portfolio duration is a maximum of         The annual report, semi-annual report, prospectus, latest unit value,
+ten years. Investments denominated in currencies other than the              and other practical information are available in the language of this
+fund's base currency, euro, are hedged to euro. Credit risk and              document, free of charge, at www.sebgroup.com/funds.
+sustainability analysis are part of the investment process. The return
+is determined by how much the fund's holdings increase or decrease
+
+
+What are the risks and what could I get in return?
+Risk indicators                                                              The summary risk indicator is a guide to the level of risk of this
+                                                                             product compared to other products. It shows how likely it is that the
+                                                                             product will lose money because of movements in the markets.
+     1         2        3         4         5        6         7             We have classified this product as 3 out of 7, which is a medium-low
+                                                                             risk class. This means that the fund has a medium-low risk of
+  Lower risk                                             Higher risk         increases and decreases in the share value. The indicator primarily
+                                                                             reflects the increases and decreases of the asset classes in which the
+                                                                             fund has invested.
+           The risk indicator assumes you keep the product for
+                                                                             Be aware of currency risk if you invest in a share class
+           3 year(s).
+                                                                             denominated in a currency that is different from the official
+
+
+Page 1/3 | Key Information Document | 12 March 2026
+
+=== pdf p.2 ===
+SEB Hybrid Capital Bond Fund – Class R (EUR) non-distributing (SE0019892050)
+
+
+currency of the country where the share class is being marketed.            This product does not include protection against market risk, which
+You will then receive payments in a different currency, so the final        means that you may lose some or all of your investment.
+return you will get depends on the exchange rate between the two
+currencies. This risk is not considered in the indicator shown above.
+Performance scenarios
+The figures shown include all the costs of the product itself, but may not include all the costs that you pay to your advisor or distributor. The
+figures do not take into account your personal tax situation, which may also affect how much you get back.
+What you will get from this product depends on future market performance. Market developments in the future are uncertain and cannot be
+accurately predicted.
+The unfavourable, moderate, and favourable scenarios shown are illustrations using the worst, average, and best performance of the
+product or a suitable benchmark over the last 10 year(s). Markets could develop very differently in the future.
+The stress scenario shows what you might get back in extreme market circumstances.
+Unfavourable: this type of scenario occurred for an investment in the product/a suitable benchmark between 30 November 2020 and
+30 November 2023.
+Moderate: this type of scenario occurred for an investment in the product/a suitable benchmark between 31 May 2022 and 30 May 2025.
+Favourable: this type of scenario occurred for an investment in the product/a suitable benchmark between 30 September 2022 and
+30 September 2025.
+
+    Recommended holding period                                                                        3 years
+
+    Example Investment                                                                                10,000 EUR
+
+                                                                                                                             If you exit after
+                                                                                                                             3 years
+                                                                                                      If you exit after      (recommended
+    Scenarios                                                                                         1 year                 holding period)
+
+    Minimum               There is no minimum guaranteed return. You could lose some or all of your
+                          investment.
+
+    Stress                What you might get back after costs                                         3,147 EUR              4,619 EUR
+                          Average return each year                                                    -68.5%                 -22.7%
+
+    Unfavourable          What you might get back after costs                                         7,897 EUR              8,780 EUR
+                          Average return each year                                                    -21.0%                 -4.2%
+
+    Moderate              What you might get back after costs                                         10,628 EUR             10,730 EUR
+                          Average return each year                                                    6.3%                   2.4%
+
+    Favourable            What you might get back after costs                                         12,817 EUR             12,868 EUR
+                          Average return each year                                                    28.2%                  8.8%
+
+
+
+What happens if SEB Funds AB is unable to pay out?
+According to law, the fund's assets may not be stored by the management company. Instead, each fund must have a specific depositary that takes
+care of the safekeeping of the fund's assets. In the unlikely event that the management company goes bankrupt, the management of the fund is
+taken over by the depositary. There is no other arranged compensation or guarantee scheme for investors in the fund.
+
+
+What are the costs?
+The person advising on or selling you this product may charge you other costs. If so, this person will provide you with information about these
+costs and how they affect your investment. If the fund is included as part of another product, e.g. unit linked insurance, there may be other costs
+for that product.
+
+Costs over time
+The tables show the amounts that are taken from your investment to cover different types of costs. These amounts depend on how much you
+invest, how long you hold the product and how well the product does. The amounts shown here are illustrations based on an example investment
+amount and different possible investment periods.
+We have assumed:
+Q    In the first year you would get back the amount that you invested (0% annual return). For the product's recommended holding period we have
+     assumed the product performs as shown in the moderate scenario.
+Q    10,000 EUR is invested.
+
+
+
+
+Page 2/3 | Key Information Document | 12 March 2026
+
+=== pdf p.3 ===
+SEB Hybrid Capital Bond Fund – Class R (EUR) non-distributing (SE0019892050)
+
+
+                                                                                                                                If you exit after
+                                                                                                                                3 years
+                                                                                                        If you exit after       (recommended
+                                                                                                        1 year                  holding period)
+
+ Total costs                                                                                            72 EUR                  210 EUR
+
+ Annual cost impact*                                                                                    0.7%                    0.7%
+
+
+
+*) This illustrates how costs reduce your return each year over the holding period. For example it shows that if you exit at the recommended
+holding period your average return per year is projected to be 3.1% before costs and 2.4% after costs. We may share part of the costs with the
+person selling you the product to cover the services they provide to you. They will inform you of the amount.
+
+Composition of costs
+
+                                                                                                                                If you exit after 1
+ One-off costs upon entry or exit                                                                                               year
+
+ Entry costs                        We do not charge an entry fee, but the person selling you the product may do so.            0 EUR
+
+ Exit costs                         We do not charge an exit fee, but the person selling you the product may do so.             0 EUR
+
+ Ongoing costs taken each year
+
+ Management fees and other          0.61% of the value of your investment per year. This is an estimate based on actual costs   61 EUR
+ administrative or operating        over the last year.
+ costs
+
+ Transaction costs                  0.11% of the value of your investment per year. This is an estimate of the costs incurred   11 EUR
+                                    when we buy and sell the underlying investments for the product. The actual amount will
+                                    vary depending on how much we buy and sell.
+
+ Incidental costs taken under specific conditions
+
+ Performance fees                   There is no performance fee for this product.                                               0 EUR
+
+
+How long should I hold it and can I take money out early?
+Recommended holding period: 3 year(s)
+The fund has no requirement for a minimum holding period, but since it invests in fixed income, it is suitable for a short to medium term investment
+horizon. You should be prepared to hold your investment in the fund for at least 3 year(s). You normally have the opportunity to sell your fund
+units all bank business days in Sweden without any extra fee.
+
+
+How can I complain?
+If you want to make a complaint about the fund, the management company or the person who has given you advice on or sold the fund to you, you
+can do so via https://seb.se/privat/om-du-inte-ar-nojd or write to kundrelationer@seb.se alternatively via post to SEB [Kundrelationer bankärenden,
+106 40 Stockholm].
+
+
+Other relevant information
+You can find more information in the fund's prospectus, which is available on the management company's website, www.sebgroup.com/funds.
+There you will also find a current version of this KID, the fund's annual report and semi-annual report, as well as information on the costs for
+previous periods.
+The previously published result scenarios can be found here: https://www.seb.se/pow/fmk/KIID/SE/SV/SE0019892050_sv_02.pdf.
+You can download the past performance over the last 2 years from our website at https://www.seb.se/pow/fmk/KIID/SE/SV/
+SE0019892050_sv_01.pdf.
+Details of the fund company's remuneration policy are available at www.sebgroup.com/funds under "SEB Funds AB". A hard copy of the
+information can also be obtained free of charge on request.
+
+
+
+
+Page 3/3 | Key Information Document | 12 March 2026
+

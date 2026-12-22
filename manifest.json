@@ -7769,5 +7769,49 @@
   "sha256": "317a35310da33376f5c02edd0b97890e49fdc5c2ab9490e32179398dd0dce646",
   "bytes": 378101,
   "final_url": "https://assets.finanzfluss.de/hippoverse/documents/LU0396343682-factsheet.pdf"
+ },
+ {
+  "isin": "SE0019892050",
+  "kind": "factsheet",
+  "url": "https://seb.se/pow/content/fonder/fonder_pdf/SEB-HYBRID_E.pdf",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/SE0019892050/factsheet_863e91e125.pdf",
+  "sha256": "863e91e1250f7bf47cc8b1d0a91f2ee2520e99217db81d297ecdd80bb2720740",
+  "bytes": 408561,
+  "final_url": "https://seb.se/pow/content/fonder/fonder_pdf/SEB-HYBRID_E.pdf"
+ },
+ {
+  "isin": "SE0019892050",
+  "kind": "kid",
+  "url": "https://seb.se/pow/fmk/KIID/SE/EN/SE0019892050_en.pdf",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/SE0019892050/kid_db9be8e69a.pdf",
+  "sha256": "db9be8e69ae451ba11e01647fc9b448a99774e278dfbcde37e1cf02bc9a2593a",
+  "bytes": 149722,
+  "final_url": "https://seb.se/pow/fmk/KIID/SE/EN/SE0019892050_en.pdf"
+ },
+ {
+  "isin": "LU0396343682",
+  "kind": "page",
+  "url": "https://www.finect.com/fondos-inversion/LU0396343682-Ubs_lux_bs__corp_sust__qacc",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/LU0396343682/page_81d19ce11c.html",
+  "sha256": "81d19ce11c40d1c48e4ec81fdbd0ee85d333dea0a39d042e9fc806a136612f35",
+  "bytes": 556977,
+  "final_url": "https://www.finect.com/fondos-inversion/LU0396343682-Ubs_lux_bs__corp_sust__qacc"
+ },
+ {
+  "isin": "IE00BD5BKF38",
+  "kind": "factsheet",
+  "url": "https://fondsen.abnamro.nl/fundscreener/en/pdf/fund?id=1441",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/IE00BD5BKF38/factsheet_aa11c53b08.pdf",
+  "sha256": "aa11c53b080983300067ea3b919ad2c872252a45f5c447f924a6a62c636681ab",
+  "bytes": 1886042,
+  "final_url": "https://fondsen.abnamro.nl/fundscreener/en/pdf/fund?id=1441"
  }
 ]
