@@ -7886,5 +7886,53 @@
   "fetched": "2026-12-22",
   "ok": false,
   "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-7226_16_01-20250331-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-7226_16_01-20261130-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-7226_16_01-20261031-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00BD5BKF38",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-8350_32_09-20250630-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00BD5BKF38",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-8350_32_09-20261130-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00BD5BKF38",
+  "kind": "factsheet",
+  "url": "https://www.swissfunddata.ch/sfdpub/docs/fsm-8350_32_09-20261031-en.pdf",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
  }
 ]
