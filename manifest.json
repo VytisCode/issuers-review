@@ -7813,5 +7813,78 @@
   "sha256": "aa11c53b080983300067ea3b919ad2c872252a45f5c447f924a6a62c636681ab",
   "bytes": 1886042,
   "final_url": "https://fondsen.abnamro.nl/fundscreener/en/pdf/fund?id=1441"
+ },
+ {
+  "isin": "LU1437018168",
+  "kind": "factsheet",
+  "url": "https://www.amundietf.lu/pdfDocuments/monthly-factsheet/LU1437018168/ENG/LUX/INSTITUTIONNEL/ETF",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/LU1437018168/factsheet_578c6dd780.pdf",
+  "sha256": "578c6dd78086349f1a0e52721c2bb9192afde62d84f2e0ff5c9960e4a5f1d9ab",
+  "bytes": 263697,
+  "final_url": "https://www.amundietf.lu/pdfDocuments/monthly-factsheet/LU1437018168/ENG/LUX/INSTITUTIONNEL/ETF"
+ },
+ {
+  "isin": "LU1437018168",
+  "kind": "factsheet",
+  "url": "https://www.amundietf.de/pdfDocuments/monthly-factsheet/LU1437018168/DEU/DEU/RETAIL/ETF",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/LU1437018168/factsheet_fc55ceac1c.pdf",
+  "sha256": "fc55ceac1c2906f6f480a755bb3561b0017311aec63f4212ff8c6b30d9ee14b8",
+  "bytes": 194684,
+  "final_url": "https://www.amundietf.de/pdfDocuments/monthly-factsheet/LU1437018168/DEU/DEU/RETAIL/ETF"
+ },
+ {
+  "isin": "LU1437018168",
+  "kind": "factsheet",
+  "url": "https://www.amundietf.co.uk/pdfDocuments/monthly-factsheet/LU1437018168/ENG/GBR/INSTITUTIONNEL/ETF",
+  "fetched": "2026-12-22",
+  "ok": true,
+  "file": "2026-12-22/LU1437018168/factsheet_8a4c7c9c6e.pdf",
+  "sha256": "8a4c7c9c6e57cc5a31a210ccdfa8e9d4580243e2cfb99e077240810a4c3a656a",
+  "bytes": 267061,
+  "final_url": "https://www.amundietf.co.uk/pdfDocuments/monthly-factsheet/LU1437018168/ENG/GBR/INSTITUTIONNEL/ETF"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://marketdata.ebnbanco.com/v3/products/document/6ea355f4-7d05-497e-80c7-5c41e38b0130",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://marketdata.ebnbanco.com/v3/products/document/4de4b6a2-3c09-45d6-86a4-f12469168345",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://docs.extraetf.com/download/IE00B2NSVP60/en/MR/",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00B2NSVP60",
+  "kind": "factsheet",
+  "url": "https://www.finanzfluss.de/document/IE00B2NSVP60/de/factsheet",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "isin": "IE00BD5BKF38",
+  "kind": "factsheet",
+  "url": "https://docs.extraetf.com/download/IE00BD5BKF38/en/MR/",
+  "fetched": "2026-12-22",
+  "ok": false,
+  "error": "HTTP Error 404: Not Found"
  }
 ]
