@@ -16,7 +16,7 @@ Tinka **PIMCO (IE00B2NSVP60), NB (IE00BD5BKF38), UBS (LU2889894270, tiksli klas�
 
 **Tik rankinei paieškai:** svetainės sąlygos draudžia sistemingą rinkimą ir kopijavimą be SIX sutikimo, todėl jos nedėti į `config/duration_funds.json`, o PDF – nei į repo, nei į fund-docs, nei į įrodymų ZIP (šaltinyje rašyti dokumentą, datą, puslapį ir svetainę). Dokumento nuoroda kas mėnesį nauja – saugoti fondo puslapio nuorodą.
 
-**Amundi:** automatinė „latest“ nuoroda visada atidaro naujausią mėnesį; data – 2 p. Jei dar praėjęs mėnuo (2026-12-22 lapkričio lapo nebuvo) – palikti „nerasta“ ir pabandyti vėliau.
+**Amundi:** automatinė „latest“ nuoroda visada atidaro naujausią mėnesį; data – 2 p. Jei dar praėjęs mėnuo (2026-12-22 lapkričio lapo nebuvo) – įrašyti paskutinę paskelbtą reikšmę su jos tikra data ir matomu įspėjimu (Vytis 2026-12-22): eilutės `status` prasideda „older month“, `asof` – dokumento data; dashboard'e ⚠, Excel geltona. Vėliau pakeisti, kai pasirodys naujas lapas.
 
 **Kur nebeieškoti:** pimco.com/gb (reikia patvirtinti, kad esi JK gyventojas), pimco.com/eu (fondo puslapio nėra), nb.com ir fundinfo.com (šalių sąraše nerasta Lietuvos), finanzfluss.de NB kopija (2023 m.). Morningstar NB skaičius – kitas rodiklis, iš jo NB reikšmės neskaičiuoti.
 
