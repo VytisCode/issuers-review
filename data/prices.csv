@@ -65,6 +65,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,EE3300004993,100.7,102.67,,5.8881,5.57926,,,https://nasdaqbaltic.com/statistics/en/instrument/EE3300004993/trading
 2026-12-21,EE3300004993,100.7,102.78,,5.88807,5.5621,,,https://nasdaqbaltic.com/statistics/en/instrument/EE3300004993/trading
 2026-12-22,EE3300004993,100.7,102.78,,5.88803,5.56198,,,https://nasdaqbaltic.com/statistics/en/instrument/EE3300004993/trading
+2026-12-23,EE3300004993,100.132,102.76,102.77,5.97843,5.56459,2,3104.6,https://nasdaqbaltic.com/statistics/en/instrument/EE3300004993/trading
 2026-10-23,LT0000134439,,100,,,7.98584,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
 2026-10-26,LT0000134439,,100,,,7.98601,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
 2026-10-27,LT0000134439,,100,,,7.98618,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
@@ -100,6 +101,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,LT0000134439,,100,,,7.99602,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
 2026-12-21,LT0000134439,,100,,,7.99559,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
 2026-12-22,LT0000134439,,100,,,7.99517,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
+2026-12-23,LT0000134439,,100,,,7.99349,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000134439/trading
 2026-10-23,LT0000406613,,99.5,,,3.57339,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000406613/trading
 2026-10-26,LT0000406613,,99.5,,,3.57634,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000406613/trading
 2026-10-27,LT0000406613,,99.5,,,3.57931,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000406613/trading
@@ -128,6 +130,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,LT0000407751,101,,,10.5005,,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000407751/trading
 2026-12-21,LT0000407751,101,,,10.5005,,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000407751/trading
 2026-12-22,LT0000407751,101,,,10.5004,,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000407751/trading
+2026-12-23,LT0000407751,100,,,10.7197,,,,https://nasdaqbaltic.com/statistics/en/instrument/LT0000407751/trading
 2026-10-23,LV0000104487,98.5,,,4.45234,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
 2026-10-26,LV0000104487,98.5,,,4.45267,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
 2026-10-27,LV0000104487,98.5,,,4.45299,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
@@ -148,6 +151,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-11-19,LV0000104487,,98.5,,,4.46142,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
 2026-11-20,LV0000104487,98.5,,98.5,4.46177,,1,2981.7,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
 2026-12-22,LV0000104487,99.7778,,,4.0692,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
+2026-12-23,LV0000104487,99.7333,,,4.08333,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000104487/trading
 2026-11-03,LV0000802528,99.47,99.58,,3.08652,2.54293,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802528/trading
 2026-11-04,LV0000802528,99.47,99.588,,3.12143,2.5305,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802528/trading
 2026-11-05,LV0000802528,99.47,99.588,,3.23204,2.61593,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802528/trading
@@ -176,6 +180,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,LV0000802684,,100.458,,,4.71686,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802684/trading
 2026-12-21,LV0000802684,,100.473,,,4.70923,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802684/trading
 2026-12-22,LV0000802684,,100.473,,,4.70904,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802684/trading
+2026-12-23,LV0000802684,,100.473,,,4.7083,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000802684/trading
 2026-10-23,LV0000805349,100,100.25,,7.49935,7.37118,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
 2026-10-26,LV0000805349,99.55,100.25,,7.73123,7.37099,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
 2026-10-27,LV0000805349,99.99,100.25,,7.50442,7.3708,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
@@ -208,6 +213,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-11,LV0000805349,99.5,100.25,100.25,7.77339,7.36389,1,1018.12,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
 2026-12-16,LV0000805349,99.5,100.25,,7.77469,7.36358,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
 2026-12-17,LV0000805349,99.5,100.25,,7.77602,7.36329,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
+2026-12-23,LV0000805349,,,101.979,,,1,3058.12,https://nasdaqbaltic.com/statistics/en/instrument/LV0000805349/trading
 2026-10-26,LV0000870129,99.25,,,3.88812,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
 2026-10-27,LV0000870129,99.25,,,3.89588,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
 2026-10-28,LV0000870129,99.25,,,3.90373,,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
@@ -225,6 +231,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-17,LV0000870129,,99.68,,,3.27936,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
 2026-12-18,LV0000870129,,99.68,,,3.2858,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
 2026-12-22,LV0000870129,,99.68,,,3.29898,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
+2026-12-23,LV0000870129,,99.69,,,3.29751,,,https://nasdaqbaltic.com/statistics/en/instrument/LV0000870129/trading
 2026-10-26,XS1853999313,,97.12,,,3.65,,,https://nasdaqbaltic.com/statistics/en/instrument/XS1853999313/trading
 2026-10-28,XS1853999313,,97.1289,,,3.65,,,https://nasdaqbaltic.com/statistics/en/instrument/XS1853999313/trading
 2026-10-30,XS1853999313,,97.1467,,,3.65,,,https://nasdaqbaltic.com/statistics/en/instrument/XS1853999313/trading
@@ -275,6 +282,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,XS2177349912,,93.4305,,,4.09985,,,https://nasdaqbaltic.com/statistics/en/instrument/XS2177349912/trading
 2026-12-21,XS2177349912,,93.435,,,4.1,,,https://nasdaqbaltic.com/statistics/en/instrument/XS2177349912/trading
 2026-12-22,XS2177349912,,93.435,,,4.10165,,,https://nasdaqbaltic.com/statistics/en/instrument/XS2177349912/trading
+2026-12-23,XS2177349912,,93.435,,,4.1083,,,https://nasdaqbaltic.com/statistics/en/instrument/XS2177349912/trading
 2026-10-23,XS3046302488,100,101.25,,5.98614,5.58901,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
 2026-10-26,XS3046302488,100,,,5.98611,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
 2026-10-27,XS3046302488,100,101,,5.98609,5.66742,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
@@ -310,6 +318,7 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,XS3046302488,100,102.5,,5.98605,5.16635,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
 2026-12-21,XS3046302488,100,102.5,,5.98607,5.16577,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
 2026-12-22,XS3046302488,100,102.5,,5.98609,5.16519,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
+2026-12-23,XS3046302488,100,102.5,,5.9862,5.16288,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3046302488/trading
 2026-10-23,XS3366323072,95,,,6.02808,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
 2026-10-26,XS3366323072,95,,,6.02876,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
 2026-10-27,XS3366323072,95,,,6.02944,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
@@ -345,3 +354,4 @@ date,isin,bid,ask,last,bid_yield,ask_yield,trades,turnover_eur,source
 2026-12-18,XS3366323072,95,,,6.06834,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
 2026-12-21,XS3366323072,95,,,6.0691,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
 2026-12-22,XS3366323072,95,,,6.06987,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
+2026-12-23,XS3366323072,95,,,6.07293,,,,https://nasdaqbaltic.com/statistics/en/instrument/XS3366323072/trading
