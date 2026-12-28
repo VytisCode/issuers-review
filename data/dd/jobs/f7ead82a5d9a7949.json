@@ -1,0 +1,100 @@
+{
+ "parent": "f7ead82a5d9a7949",
+ "name": "DD_Funds_iShares_Edge_MSCI_USA_Min_Vol_Advanced_IE00BKVL7331_2026-12-28_documents.zip",
+ "sources": [
+  {
+   "key": "W1",
+   "title": "iShares – product page iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF (key facts, sectors, securities lending), read 28.12.2026",
+   "url": "https://www.ishares.com/uk/individual/en/products/313214/ishares-edge-msci-usa-minimum-volatility-advanced-ucits-etf",
+   "expect": [
+    "Minimum Volatility Advanced"
+   ]
+  },
+  {
+   "key": "J1",
+   "title": "justETF – profile iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF, IE00BKVL7331, read 28.12.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BKVL7331",
+   "expect": [
+    "IE00BKVL7331"
+   ]
+  },
+  {
+   "key": "J2",
+   "title": "justETF – profile iShares Edge S&P 500 Minimum Volatility UCITS ETF, IE00B6SPMN59, read 28.12.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B6SPMN59",
+   "expect": [
+    "IE00B6SPMN59"
+   ]
+  },
+  {
+   "key": "J3",
+   "title": "justETF – profile SPDR S&P 500 Low Volatility UCITS ETF, IE00B802KR88, read 28.12.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B802KR88",
+   "expect": [
+    "IE00B802KR88"
+   ]
+  },
+  {
+   "key": "J4",
+   "title": "justETF – profile Xtrackers MSCI USA UCITS ETF 1C, IE00BJ0KDR00, read 28.12.2026",
+   "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00BJ0KDR00",
+   "expect": [
+    "IE00BJ0KDR00"
+   ]
+  },
+  {
+   "key": "N1",
+   "title": "Central Bank of Ireland – warning notice on unauthorised firms cloning “BlackRock Asset Management Ireland Limited”, 26.09.2022, updated 20.10.2026",
+   "url": "https://www.centralbank.ie/news/article/warning-notice-central-bank-of-ireland-issues-warning-on-unauthorised-firm-blackrock-asset-management-ireland-limited-28-apr-2023",
+   "expect": [
+    "BlackRock Asset Management Ireland"
+   ]
+  },
+  {
+   "key": "N2",
+   "title": "Texas Attorney General – press release “Trump Administration Supports Attorney General Ken Paxton’s Lawsuit Against BlackRock, State Street …”, 23.05.2025",
+   "url": "https://www.texasattorneygeneral.gov/news/releases/trump-administration-supports-attorney-general-ken-paxtons-lawsuit-against-blackrock-state-street",
+   "expect": [
+    "BlackRock"
+   ]
+  },
+  {
+   "key": "N3",
+   "title": "Climate Litigation Database – Texas v. BlackRock, Inc., No. 6:24-cv-00437 (E.D. Tex.), case page",
+   "url": "https://www.climatecasechart.com/document/texas-v-blackrock-inc_f224",
+   "expect": [
+    "BlackRock"
+   ]
+  },
+  {
+   "key": "P1",
+   "title": "iShares VI plc – Prospectus dated 30.11.2026 (fund section pp.41–42; SFDR p.31; PAIs p.32; anticipated tracking error p.106; securities lending p.108; manager p.178; reports p.186; investment restrictions Schedule III pp.207–210; SFDR pre-contractual annex pp.232–241); PDF page = printed page",
+   "url": "https://www.ishares.com/uk/individual/en/literature/prospectus/ishares-vi-plc-prospectus-en.pdf"
+  },
+  {
+   "key": "K1",
+   "title": "PRIIPs Key Information Document, iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF USD Accu (IE00BKVL7331), 17.12.2026",
+   "url": "https://www.ishares.com/uk/individual/en/literature/kiid/eu-priips-ishares-edge-msci-usa-minimum-volatility-advanced-ucits-etf-usd-acc-ie00bkvl7331-en.pdf"
+  },
+  {
+   "key": "F1",
+   "title": "Factsheet, iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF USD (Acc), November 2026 (performance as of 30.11.2026)",
+   "url": "https://www.ishares.com/uk/individual/en/literature/fact-sheet/mvea-ishares-edge-msci-usa-minimum-volatility-advanced-ucits-etf-fund-fact-sheet-en-gb.pdf"
+  },
+  {
+   "key": "A1",
+   "title": "iShares VI plc – Annual report and audited financial statements, year ended 31.03.2026 (731 pages); tag = PDF page (the printed page number is one lower)",
+   "url": "https://www.ishares.com/uk/individual/en/literature/annual-report/ishares-vi-plc-annual-report-en-31-mar-26.pdf"
+  },
+  {
+   "key": "A2",
+   "title": "iShares VI plc – Interim report and unaudited financial statements, period ended 30.09.2026 (599 pages); tag = PDF page",
+   "url": "https://www.ishares.com/uk/individual/en/literature/interim-report/ishares-vi-plc-interim-report-en-30-sep-26.pdf"
+  },
+  {
+   "key": "E1",
+   "title": "SFDR website disclosure, iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF (12 pages)",
+   "url": "https://www.ishares.com/uk/individual/en/literature/sfdr-web-disclosure/sfdr-web-disclosure-ismveattl-en.pdf"
+  }
+ ]
+}
