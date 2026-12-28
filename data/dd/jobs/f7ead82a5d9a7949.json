@@ -96,5 +96,12 @@
    "title": "SFDR website disclosure, iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF (12 pages)",
    "url": "https://www.ishares.com/uk/individual/en/literature/sfdr-web-disclosure/sfdr-web-disclosure-ismveattl-en.pdf"
   }
- ]
+ ],
+ "problems": [
+  {
+   "key": "N3",
+   "why": "nėra laukiamo teksto: BlackRock"
+  }
+ ],
+ "done": "dfc69a57393bbdef"
 }
