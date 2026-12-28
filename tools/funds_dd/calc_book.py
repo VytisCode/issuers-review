@@ -109,6 +109,8 @@ class Sheet:
             ch.add_data(Reference(self.ws, min_col=col, min_row=hr, max_row=r1), titles_from_data=True)
         ch.set_categories(Reference(self.ws, min_col=cats[2], min_row=cats[0], max_row=cats[1]))
         for k, s in enumerate(ch.series):
+            if kind == "bar":
+                s.invertIfNegative = False  # kitaip Excel neigiamus stulpelius rodo baltus
             if colors and k < len(colors) and colors[k]:
                 if kind == "bar":
                     s.graphicalProperties.solidFill = colors[k]
