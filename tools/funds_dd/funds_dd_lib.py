@@ -276,6 +276,8 @@ def column_chart(slide, box, cats, series, title=None, size=10, number_format='0
     for k, s in enumerate(plot.series):
         s.format.fill.solid()
         s.format.fill.fore_color.rgb = RGBColor.from_string(palette[k % len(palette)])
+        # be šito PowerPoint neigiamus stulpelius rodo baltus (tik kontūras) – Vytis 2026-12-28, MVEA DD
+        s.invert_if_negative = False
     va = ch.value_axis
     va.has_major_gridlines = True
     va.major_gridlines.format.line.color.rgb = RGBColor(0xE6, 0xE6, 0xE6)
@@ -352,6 +354,7 @@ def signed_bars(slide, box, cats, vals, title=None, size=10, number_format='+0.0
     plot.data_labels.number_format_is_linked = False
     plot.data_labels.position = XL_LABEL_POSITION.OUTSIDE_END
     ser = plot.series[0]
+    ser.invert_if_negative = False  # kitaip PowerPoint neigiamus stulpelius rodo baltus
     for i, v in enumerate(vals):
         pt = ser.points[i]
         pt.format.fill.solid()
