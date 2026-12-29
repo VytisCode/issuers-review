@@ -50,11 +50,50 @@ def ext_for(url, ctype, data):
 CHROME = next((c for c in ("google-chrome", "chromium", "chromium-browser") if shutil.which(c)), None)
 
 
+# Sutikimo / sąlygų langų mygtukai (tikslus matomas tekstas). Be paspaudimo PDF kopija uždengta langu –
+# Vytis 2026-12-29: iShares produkto puslapis (MVEA DD, W1) buvo nematomas po „Terms and condition“ langu.
+CONSENT = ("Accept", "Accept all", "Accept All", "Accept All Cookies", "Accept all cookies", "I agree", "I Agree", "Agree", "Allow all", "OK")
+
+
+def _pdf_playwright(url):
+    """Puslapis per Playwright (Python paketas, naršyklė – ta pati CHROME): paspaudžia sutikimo mygtukus ir spausdina PDF.
+    Nėra paketo ar nepavyko – None (tada senas būdas per Chrome komandinę eilutę)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return None
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch(executable_path=shutil.which(CHROME) or CHROME, args=["--no-sandbox"])
+            try:
+                pg = b.new_page()
+                pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+                pg.wait_for_timeout(6000)
+                for t in CONSENT:
+                    try:
+                        el = pg.get_by_text(t, exact=True).locator("visible=true")
+                        if el.count():
+                            el.first.click(timeout=3000)
+                            pg.wait_for_timeout(1500)
+                    except Exception:  # noqa: BLE001
+                        pass
+                pg.emulate_media(media="screen")
+                pdf = pg.pdf(format="A4", print_background=True)
+            finally:
+                b.close()
+        return pdf if len(pdf) > 1000 else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def as_pdf(url, data, ext):
     """Tinklalapį išsaugo PDF (savininko prašymas 2026-10-23: kad dokumentas išliktų, net jei svetainė dings).
     Naudoja GitHub Actions turimą Chrome; nepavykus – paliekamas HTML."""
     if ext != ".html" or not CHROME:
         return data, ext
+    pdf = _pdf_playwright(url)
+    if pdf:
+        return pdf, ".pdf"
     with tempfile.TemporaryDirectory() as td:
         out = Path(td) / "page.pdf"
         try:

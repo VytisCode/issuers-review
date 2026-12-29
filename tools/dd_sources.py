@@ -37,6 +37,21 @@ BAD = [
 ]
 
 
+# PDF kopijos 1–2 psl. dar matomas sąlygų / slapukų langas (Vytis 2026-12-29: iShares W1 buvo uždengtas „Terms and condition“)
+COVER = re.compile(r"terms and conditions?\b.{0,1500}\b(?:accept|decline)\b|\b(?:accept all cookies|reject all|manage cookies)\b")
+
+
+def covered(data):
+    """Priežastis, jei puslapio PDF kopija uždengta sutikimo langu, kitaip None."""
+    try:
+        from pypdf import PdfReader
+        t = " ".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(data)).pages[:2])
+    except Exception:  # noqa: BLE001
+        return None
+    low = re.sub(r"\s+", " ", t).lower()
+    return "puslapis uždengtas sąlygų / slapukų langu" if COVER.search(low[:6000]) else None
+
+
 def text_of(data, ext):
     """Tekstas patikrai: PDF - pypdf (iki 40 psl.), HTML - be žymų ir skriptų, kita - tuščia (netikrinama)."""
     if ext == ".pdf" or data[:5] == b"%PDF-":
@@ -127,6 +142,7 @@ def run():
                         continue
                     data, ext = A.as_pdf(s["url"], data, ext)
                     why = check(s, data, ext) if ext == ".pdf" else None  # Chrome vaizdas gali skirtis nuo HTML
+                    why = why or (covered(data) if ext == ".pdf" else None)
                     if why:
                         lines.append(line + f"  (NETINKA - neįtraukta: {why})"); bad.append((s["key"], why))
                         continue
