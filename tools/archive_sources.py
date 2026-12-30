@@ -77,6 +77,13 @@ def _pdf_playwright(url):
                             pg.wait_for_timeout(1500)
                     except Exception:  # noqa: BLE001
                         pass
+                # justETF „Check your settings“ (šalis / investuotojo tipas) – mygtukas „Save“, ne „Accept“ (Vytis 2026-12-30: visi 4 J# uždengti)
+                try:
+                    if pg.get_by_text("Check your settings", exact=True).locator("visible=true").count():
+                        pg.get_by_role("button", name="Save", exact=True).locator("visible=true").first.click(timeout=3000)
+                        pg.wait_for_timeout(1500)
+                except Exception:  # noqa: BLE001
+                    pass
                 pg.emulate_media(media="screen")
                 pdf = pg.pdf(format="A4", print_background=True)
             finally:
