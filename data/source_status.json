@@ -1,12 +1,12 @@
 {
  "news": {
-  "date": "2026-12-29",
-  "new": 6,
+  "date": "2026-12-30",
+  "new": 12,
   "errors": []
  },
  "filings": {
-  "date": "2026-12-29",
-  "new": 1,
+  "date": "2026-12-30",
+  "new": 0,
   "baseline": 0,
   "errors": [
    "luminor: https://luminor.lv/en/financial-reports: HTTP Error 403: Forbidden",
@@ -14,7 +14,7 @@
   ]
  },
  "market": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "errors": []
  }
 }
