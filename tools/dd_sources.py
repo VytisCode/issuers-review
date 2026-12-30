@@ -38,7 +38,8 @@ BAD = [
 
 
 # PDF kopijos 1–2 psl. dar matomas sąlygų / slapukų langas (Vytis 2026-12-29: iShares W1 buvo uždengtas „Terms and condition“)
-COVER = re.compile(r"terms and conditions?\b.{0,1500}\b(?:accept|decline)\b|\b(?:accept all cookies|reject all|manage cookies)\b")
+COVER = re.compile(r"terms and conditions?\b.{0,1500}\b(?:accept|decline)\b|\b(?:accept all cookies|reject all|manage cookies)\b"
+                   r"|check your settings\b.{0,600}\binvestor type\b")  # justETF nustatymų langas (Vytis 2026-12-30)
 
 
 def covered(data):
