@@ -47,7 +47,7 @@ def ext_for(url, ctype, data):
     return "." + m.group(1) if m else ".bin"
 
 
-CHROME = next((c for c in ("google-chrome", "chromium", "chromium-browser") if shutil.which(c)), None)
+CHROME = os.environ.get("CHROME_PATH") or next((c for c in ("google-chrome", "chromium", "chromium-browser") if shutil.which(c)), None)
 
 
 # Sutikimo / sąlygų langų mygtukai (tikslus matomas tekstas). Be paspaudimo PDF kopija uždengta langu –
