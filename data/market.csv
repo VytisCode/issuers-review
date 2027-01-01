@@ -115,6 +115,7 @@ euribor_12m,2026-08,2.9536667,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U
 euribor_12m,2026-09,3.247,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 euribor_12m,2026-10,3.2385909,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 euribor_12m,2026-11,3.3139048,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
+euribor_12m,2026-12,3.3348182,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 euribor_3m,2023-10,3.9676364,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 euribor_3m,2023-11,3.9716364,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 euribor_3m,2023-12,3.9348947,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
@@ -153,6 +154,7 @@ euribor_3m,2026-08,2.5131429,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2
 euribor_3m,2026-09,2.6350455,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 euribor_3m,2026-10,2.6346818,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 euribor_3m,2026-11,2.7874762,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
+euribor_3m,2026-12,2.8771818,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 euribor_6m,2023-10,4.1148182,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 euribor_6m,2023-11,4.0646818,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 euribor_6m,2023-12,3.9269474,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
@@ -191,3 +193,4 @@ euribor_6m,2026-08,2.7133333,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2
 euribor_6m,2026-09,2.9215909,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 euribor_6m,2026-10,2.9746818,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 euribor_6m,2026-11,3.032619,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
+euribor_6m,2026-12,3.1383182,https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
